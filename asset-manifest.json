@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/civic-ai-voting/static/css/main.972bd819.css",
+    "main.js": "/civic-ai-voting/static/js/main.89527ae7.js",
+    "index.html": "/civic-ai-voting/index.html",
+    "main.972bd819.css.map": "/civic-ai-voting/static/css/main.972bd819.css.map",
+    "main.89527ae7.js.map": "/civic-ai-voting/static/js/main.89527ae7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.972bd819.css",
+    "static/js/main.89527ae7.js"
+  ]
+}
